@@ -8,7 +8,7 @@ OpenFeedReaderBot è uno script Python che legge automaticamente gli articoli pu
 
 - Estrae gli articoli dal feed RSS di Open.
 - Invia automaticamente i nuovi articoli a un canale Telegram.
-- Evita messaggi duplicati grazie a un controllo sui link già inviati.
+- Evita messaggi duplicati grazie a un controllo sui link già inviati. 
 - Supporta HTML per un formato messaggio più leggibile.
 - Utilizza `asyncio` per una gestione asincrona moderna.
 
